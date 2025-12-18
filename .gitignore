@@ -1,0 +1,16 @@
+.gradle
+build/
+!build/libs
+*.iml
+.idea/
+*.swp
+*~
+.DS_Store
+logs/
+*.log
+target/
+.DS_Store
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
